@@ -144,7 +144,7 @@
       border-radius: 38px 38px 0 0;
       background: #cfa97a;
       border: 2px solid #1b1a18;
-      z-index: 1;
+      z-index: 2;
     }
 
     .duck-coat::before {
@@ -168,7 +168,7 @@
       border-radius: 50% 50% 46% 46%;
       background: #f6d55c;
       border: 2px solid #1b1a18;
-      z-index: 2;
+      z-index: 3;
     }
 
     .duck-head::before {
@@ -202,7 +202,7 @@
       border-radius: 4px 12px 12px 4px;
       background: #e57224;
       border: 2px solid #1b1a18;
-      z-index: 3;
+      z-index: 4;
     }
 
     .duck-scarf {
@@ -214,7 +214,7 @@
       border-radius: 999px;
       background: #c94b32;
       border: 2px solid #1b1a18;
-      z-index: 4;
+      z-index: 5;
     }
 
     .duck-scarf::after {
@@ -228,6 +228,243 @@
       background: #c94b32;
       border: 2px solid #1b1a18;
       transform: rotate(-6deg);
+    }
+
+    /* Варианты утки для рекомендуемых образов */
+    .duck-art--look {
+      width: 140px;
+      height: 148px;
+      border-radius: 20px;
+    }
+
+    .duck-art--look .duck-head {
+      left: 39px;
+      width: 48px;
+      height: 44px;
+    }
+
+    .duck-art--look .duck-head::before {
+      right: 11px;
+      top: 13px;
+      width: 6px;
+      height: 6px;
+    }
+
+    .duck-art--look .duck-head::after {
+      right: 12px;
+      top: 23px;
+      width: 8px;
+      height: 4px;
+    }
+
+    .duck-art--look .duck-beak {
+      left: 81px;
+      width: 23px;
+      height: 13px;
+    }
+
+    /* Образ 1: Дождливый променад */
+    .duck-art--rainy {
+      background: linear-gradient(180deg, #cddbe3 0%, #e8eff2 100%);
+    }
+
+    .duck-art--rainy::before {
+      left: 16px;
+      top: 14px;
+      box-shadow:
+        94px -2px 0 rgba(58, 92, 108, 0.35),
+        100px 26px 0 rgba(58, 92, 108, 0.25),
+        -4px 28px 0 rgba(58, 92, 108, 0.25);
+    }
+
+    .duck-art--rainy::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 14px;
+      background: #b4c8d3;
+      border-top: 1.5px solid rgba(27, 26, 24, 0.2);
+      z-index: 0;
+    }
+
+    .duck-art--rainy .duck-head {
+      top: 14px;
+    }
+
+    .duck-art--rainy .duck-beak {
+      top: 29px;
+    }
+
+    .duck-art--rainy .duck-coat {
+      left: 24px;
+      top: 55px;
+      bottom: auto;
+      width: 84px;
+      height: 64px;
+      border-radius: 30px 30px 8px 8px;
+      background: #dcc094;
+    }
+
+    .duck-art--rainy .duck-coat::before {
+      left: 37px;
+      top: 22px;
+      width: 6px;
+      height: 6px;
+      box-shadow: 0 16px 0 #1b1a18;
+    }
+
+    .duck-art--rainy .duck-scarf {
+      left: 34px;
+      top: 50px;
+      width: 58px;
+      height: 15px;
+      background: #f2c029;
+    }
+
+    .duck-art--rainy .duck-scarf::after {
+      right: 7px;
+      top: 8px;
+      width: 13px;
+      height: 24px;
+      background: #f2c029;
+    }
+
+    .duck-boots {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
+
+    .duck-boots::before,
+    .duck-boots::after {
+      content: "";
+      position: absolute;
+      top: 115px;
+      width: 20px;
+      height: 20px;
+      border-radius: 4px 9px 4px 4px;
+      background: #2f4550;
+      border: 2px solid #1b1a18;
+    }
+
+    .duck-boots::before {
+      left: 41px;
+    }
+
+    .duck-boots::after {
+      left: 69px;
+    }
+
+    /* Образ 2: Городская классика */
+    .duck-art--classic {
+      background: linear-gradient(180deg, #e7e1d6 0%, #f4efe6 100%);
+    }
+
+    .duck-art--classic::before {
+      display: none;
+    }
+
+    .duck-art--classic .duck-head {
+      top: 24px;
+    }
+
+    .duck-art--classic .duck-beak {
+      top: 39px;
+    }
+
+    .duck-art--classic .duck-coat {
+      left: 22px;
+      top: 64px;
+      bottom: -6px;
+      width: 92px;
+      height: auto;
+      border-radius: 34px 34px 0 0;
+      background: #4a4f59;
+    }
+
+    .duck-art--classic .duck-coat::before {
+      left: 41px;
+      top: 24px;
+      width: 6px;
+      height: 6px;
+      box-shadow: 0 18px 0 #1b1a18;
+    }
+
+    .duck-art--classic .duck-coat::after {
+      content: "";
+      position: absolute;
+      left: 32px;
+      top: 0;
+      width: 24px;
+      height: 16px;
+      background: #363a42;
+      border-radius: 0 0 12px 12px;
+      border: 2px solid #1b1a18;
+      border-top: none;
+    }
+
+    .duck-beret {
+      position: absolute;
+      left: 30px;
+      top: 10px;
+      width: 56px;
+      height: 21px;
+      border-radius: 52% 48% 36% 36%;
+      background: #8c3439;
+      border: 2px solid #1b1a18;
+      transform: rotate(-9deg);
+      z-index: 5;
+    }
+
+    .duck-beret::before {
+      content: "";
+      position: absolute;
+      left: 23px;
+      top: -6px;
+      width: 6px;
+      height: 6px;
+      border-radius: 3px 3px 0 0;
+      background: #8c3439;
+      border: 2px solid #1b1a18;
+      border-bottom: none;
+    }
+
+    .duck-brooch {
+      position: absolute;
+      left: 78px;
+      top: 84px;
+      width: 16px;
+      height: 12px;
+      border-radius: 50% 50% 45% 45%;
+      background: #f2c029;
+      border: 1.5px solid #1b1a18;
+      z-index: 4;
+    }
+
+    .duck-brooch::before {
+      content: "";
+      position: absolute;
+      right: 1px;
+      top: -6px;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #f2c029;
+      border: 1.5px solid #1b1a18;
+    }
+
+    .duck-brooch::after {
+      content: "";
+      position: absolute;
+      right: -4px;
+      top: -3px;
+      width: 6px;
+      height: 4px;
+      border-radius: 0 3px 3px 0;
+      background: #e57224;
+      border: 1px solid #1b1a18;
     }
 
     /* Отдельная карточка рекомендации */
@@ -275,6 +512,13 @@
 
     .recommendation-body {
       padding: 24px;
+    }
+
+    .recommendation-result {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      align-items: center;
+      gap: 22px;
     }
 
     .recommendation-placeholder {
@@ -337,6 +581,15 @@
       .about {
         padding: 20px 18px;
       }
+
+      .recommendation-result {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .duck-art--look {
+        justify-self: center;
+      }
     }
   </style>
 </head>
@@ -390,10 +643,12 @@
   <script>
     const looks = [
       {
+        variant: "rainy",
         title: "Дождливый променад",
         description: "Непромокаемое бежевое пальто-тренч, жёлтый шарф и ботинки для прогулки вдоль набережной."
       },
       {
+        variant: "classic",
         title: "Городская классика",
         description: "Тёплое шерстяное пальто графитового оттенка, мягкий берет и акцентная брошь-утка для прохладного дня в центре."
       }
@@ -405,6 +660,24 @@
     const output = document.getElementById("recommendation-output");
     let currentIndex = -1;
 
+    function createDuckLook(variant) {
+      const stage = document.createElement("div");
+      stage.className = `duck-art duck-art--look duck-art--${variant}`;
+      stage.setAttribute("aria-hidden", "true");
+
+      const parts = variant === "rainy"
+        ? ["duck-boots", "duck-coat", "duck-head", "duck-beak", "duck-scarf"]
+        : ["duck-coat", "duck-head", "duck-beak", "duck-beret", "duck-brooch"];
+
+      for (const partName of parts) {
+        const part = document.createElement("div");
+        part.className = partName;
+        stage.append(part);
+      }
+
+      return stage;
+    }
+
     pickButton.addEventListener("click", () => {
       currentIndex = (currentIndex + 1) % looks.length;
       const look = looks[currentIndex];
@@ -413,6 +686,11 @@
       badge.textContent = `Вариант ${currentIndex + 1} из ${looks.length}`;
       output.replaceChildren();
 
+      const result = document.createElement("div");
+      result.className = "recommendation-result";
+
+      const text = document.createElement("div");
+
       const title = document.createElement("h3");
       title.className = "recommendation-title";
       title.textContent = look.title;
@@ -420,7 +698,9 @@
       const description = document.createElement("p");
       description.textContent = look.description;
 
-      output.append(title, description);
+      text.append(title, description);
+      result.append(createDuckLook(look.variant), text);
+      output.append(result);
     });
   </script>
 </body>
